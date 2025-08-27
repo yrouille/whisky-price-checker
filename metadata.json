@@ -1,0 +1,7 @@
+{
+  "name": "Whisky Price Checker",
+  "description": "An application to help you determine if a whisky price is fair by comparing it to online prices. You can take a photo of the bottle or enter its name, provide the price, and get an instant analysis with a price comparison chart.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
